@@ -11,39 +11,37 @@ import org.springframework.core.annotation.Order;
 import org.springframework.stereotype.Component;
 
 /**
- * 人工干预事件监听器
+ * 人工干预事件监听器 —— 检测"卖家在闲鱼 APP 里手动回复" → 标记会话人工接管、暂停 AI 自动回复。
  *
- * <p>监听 {@link ChatMessageReceivedEvent} 事件，检测卖家通过闲鱼APP手动回复的消息，
- * 触发人工接管，在指定时间内暂停该会话的AI自动回复。</p>
- *
- * <p>触发条件：</p>
+ * <p><b>识别逻辑（容易踩坑）</b>：卖家手动回复在协议里同样是一条 contentType=1 的"用户消息"，
+ * 唯一区别是 {@code senderUserId == 本账号闲鱼 userId}。因此这里与 AutoReplyListener 正好相反：
  * <ul>
- *   <li>contentType = 1（用户消息）</li>
- *   <li>消息发送者是自己（卖家通过闲鱼APP直接回复）</li>
- *   <li>商品开启了人工干预开关</li>
+ *   <li>本监听器只处理"自己发的"消息 → 触发接管；</li>
+ *   <li>AutoReplyListener 只处理"不是自己发的"消息 → 触发自动回复。</li>
  * </ul>
+ * 两者共享同一个事件，靠 senderUserId 是否等于 ownUserId 分工。
  *
- * <p>与 {@link ChatMessageEventAutoReplyListener} 的区别：</p>
- * <ul>
- *   <li>AutoReplyListener：买家消息 → 触发自动回复</li>
- *   <li>本Listener：卖家消息 → 触发人工接管，暂停自动回复</li>
- * </ul>
+ * <p><b>@Order(1) 无 @Async</b>：同步、在发布线程里最先执行——保证在自动回复监听器判断"是否被接管"
+ * 之前，接管状态已经写入。若改成 @Async 或更大 @Order，会出现"卖家刚回完，AI 又自动回一条"的竞态。
  *
- * @author IAMLZY
- * @date 2026/5/14
+ * <p><b>真正的接管写入</b>在 {@code AutoReplyDelayService.recordSellerManualReply}：
+ * 它会检查人工干预开关、标记接管、并取消该会话待执行的延迟自动回复任务。
  */
 @Slf4j
 @Component
 public class ChatMessageEventHumanInterventionListener {
 
+    /** 延迟回复服务：负责取消待执行任务 + 记录卖家手动回复（触发接管）。 */
     @Autowired
     private AutoReplyDelayService autoReplyDelayService;
 
+    /** 账号服务：取本账号的闲鱼 userId 用于判断发送者是不是卖家自己。 */
     @Autowired
     private AccountService accountService;
 
     /**
-     * 处理聊天消息接收事件 - 检测卖家手动回复并触发人工接管
+     * 处理聊天消息接收事件 - 检测卖家手动回复并触发人工接管。
+     * 全程 try/catch，避免影响同一事件的其他监听器/发布方线程。
      *
      * @param event 聊天消息接收事件
      */

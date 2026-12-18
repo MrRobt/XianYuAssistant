@@ -11,30 +11,32 @@ import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Component;
 
 /**
- * 会保存所有聊天消息
- * 
- * <p>监听 {@link ChatMessageReceivedEvent} 事件，负责将消息异步保存到数据库</p>
- * 
- * <p>特点：</p>
- * <ul>
- *   <li>使用@Async异步执行，不阻塞WebSocket消息接收</li>
- *   <li>自动去重，避免重复保存</li>
- *   <li>独立模块，与其他监听器互不影响</li>
- * </ul>
- * 
- * @author feijimiao
- * @since 1.0
+ * 聊天消息落库监听器 —— 把每条 WebSocket 收到的消息异步存进 {@code xianyu_chat_message}。
+ *
+ * <p><b>为什么异步</b>：WebSocket 读线程必须尽快返回，否则心跳/后续消息会积压；
+ * 写库慢不应拖慢收包。代价是：消息"收到"与"入库"有毫秒级延迟，
+ * 依赖"库里有这条消息"的后续逻辑（如延迟自动回复）需考虑这个时间差。
+ *
+ * <p><b>去重</b>：先按 (accountId, pnmId) 查，存在就跳过；再兜底捕获
+ * "UNIQUE constraint failed"（并发下查不到但插入冲突）。双重保险保证同一条消息只存一份。
+ *
+ * <p><b>字段映射</b>：用 {@code BeanUtils.copyProperties} 从 {@link ChatMessageData} 拷贝到实体，
+ * 依赖同名字段；改 DTO 字段名时记得同步改实体，否则会静默丢字段。
  */
 @Slf4j
 @Component
 public class ChatMessageEventSaveListener {
     
+    /** 聊天消息表 Mapper。 */
     @Autowired
     private XianyuChatMessageMapper chatMessageMapper;
     
     /**
-     * 处理聊天消息接收事件 - 保存消息到数据库
-     * 
+     * 处理聊天消息接收事件 - 保存消息到数据库。
+     *
+     * <p>注意 {@code BeanUtils.copyProperties} 在 try 之前执行：若 DTO 有字段类型与实体不兼容，
+     * 会在进入 try 前抛异常并直接冒泡到 Spring 异步执行器（不会被本方法的 catch 捕获）。
+     *
      * @param event 聊天消息接收事件
      */
     @Async
