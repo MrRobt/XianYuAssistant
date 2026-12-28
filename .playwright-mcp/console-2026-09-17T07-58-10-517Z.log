@@ -1,0 +1,7 @@
+[      50ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      96ms] [LOG] 发送请求: /login/checkUserExists undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     127ms] [LOG] 收到响应: /login/checkUserExists {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     127ms] [LOG] [Login] checkUserExists response: {"code":200,"msg":"操作成功","data":{"exists":true}} @ http://localhost:12400/assets/index-BYksASAO.js:0
+[     127ms] [LOG] [Login] mode set to: login @ http://localhost:12400/assets/index-BYksASAO.js:0
+[     246ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:12400/login:0
+[    1048ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19

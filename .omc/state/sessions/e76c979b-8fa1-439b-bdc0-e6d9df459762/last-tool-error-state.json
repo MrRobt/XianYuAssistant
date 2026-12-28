@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"F:\\\\code\\\\XianYuAssistant\\\\.claude\\\\settings.json\"}",
+  "error": "File does not exist. Note: your current working directory is F:\\code\\XianYuAssistant.",
+  "timestamp": "2026-10-18T12:04:56.520Z",
+  "retry_count": 1
+}

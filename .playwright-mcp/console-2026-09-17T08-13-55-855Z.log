@@ -1,0 +1,261 @@
+[      51ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[      70ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[      70ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[      90ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     123ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 200, msg: 操作成功, data: Array(1)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     524ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    9207ms] [LOG] 发送请求: /items/list {xianyuAccountId: 1, pageNum: 1, pageSize: 100, onlyOnSale: false} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    9377ms] [LOG] 收到响应: /items/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   10803ms] [LOG] 发送请求: /claude-skill-binding/listWithSkill {accountId: 1, xyGoodsId: 1083521690943} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   10823ms] [LOG] 收到响应: /claude-skill-binding/listWithSkill {code: 500, message: class java.lang.String cannot be cast to class jav…er are in module java.base of loader 'bootstrap')} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   10826ms] Error: class java.lang.String cannot be cast to class java.lang.Number (java.lang.String and java.lang.Number are in module java.base of loader 'bootstrap')
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1187
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async b (http://localhost:12400/assets/index-3uD-4fbo.js:1:1551)
+[   20859ms] [LOG] 发送请求: /claude-skill-binding/bind {accountId: 1, xyGoodsId: 1083521690943, items: Array(1)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   20870ms] [LOG] 收到响应: /claude-skill-binding/bind {code: 500, message: class java.lang.String cannot be cast to class jav…er are in module java.base of loader 'bootstrap')} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   20870ms] [ERROR] Error: class java.lang.String cannot be cast to class java.lang.Number (java.lang.String and java.lang.Number are in module java.base of loader 'bootstrap')
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1187
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async U (http://localhost:12400/assets/index-3uD-4fbo.js:1:2166) @ http://localhost:12400/assets/index-CHiMwVMP.js:1
+[   24323ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   24323ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   24353ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   24354ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 200, msg: 操作成功, data: Array(1)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   25882ms] [LOG] 发送请求: /claude-skill/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   25882ms] [LOG] 发送请求: /claude-skill/status {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   25905ms] [LOG] 收到响应: /claude-skill/list {code: 200, msg: 操作成功, data: Array(6)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   25959ms] [LOG] 收到响应: /claude-skill/status {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4075469ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4075470ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4075526ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 401, msg: 账号已在其他设备登录} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4075750ms] [ERROR] Error: 账号已在其他设备登录
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1054
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async V (http://localhost:12400/assets/index-3uD-4fbo.js:1:1412)
+    at async Promise.all (index 1)
+    at async http://localhost:12400/assets/index-3uD-4fbo.js:1:2389 @ http://localhost:12400/assets/index-CHiMwVMP.js:1
+[ 4075755ms] [LOG] 收到响应: /account/list {code: 401, msg: 账号已在其他设备登录} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4075756ms] [ERROR] loadAccounts failed Error: 账号已在其他设备登录
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1054
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async w (http://localhost:12400/assets/index-3uD-4fbo.js:1:912)
+    at async Promise.all (index 0) @ http://localhost:12400/assets/index-3uD-4fbo.js:0
+[ 4075910ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4075938ms] [LOG] 发送请求: /login/checkUserExists undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4075950ms] [LOG] 收到响应: /login/checkUserExists {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4075951ms] [LOG] [Login] checkUserExists response: {"code":200,"msg":"操作成功","data":{"exists":true}} @ http://localhost:12400/assets/index-DhThOSxc.js:0
+[ 4075951ms] [LOG] [Login] mode set to: login @ http://localhost:12400/assets/index-DhThOSxc.js:0
+[ 4076075ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:12400/login:0
+[ 4076792ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4077245ms] [LOG] 发送请求: /login/login {username: admin, password: admin123} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078034ms] [LOG] 收到响应: /login/login {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078071ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078301ms] [LOG] 发送请求: /dashboard/stats {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078301ms] [LOG] 发送请求: /data-panel/stats {date: 2026-09-16} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078302ms] [LOG] 发送请求: /data-panel/trend {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078609ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078610ms] [LOG] 收到响应: /dashboard/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078615ms] [LOG] 收到响应: /data-panel/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078616ms] [LOG] 收到响应: /data-panel/trend {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078621ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078621ms] [LOG] 发送请求: /data-panel/salesRevenue {dimension: day, startDate: 2026-09-03, endDate: 2026-09-17} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078644ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4078718ms] [LOG] 收到响应: /data-panel/salesRevenue {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4080701ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4080702ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4080722ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4080723ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 200, msg: 操作成功, data: Array(6)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4082388ms] [LOG] 发送请求: /claude-skill/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4082388ms] [LOG] 发送请求: /claude-skill/status {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4082414ms] [LOG] 收到响应: /claude-skill/list {code: 200, msg: 操作成功, data: Array(6)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4082425ms] [LOG] 收到响应: /claude-skill/status {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084589ms] [LOG] 发送请求: /system/currentUser undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084658ms] [LOG] 收到响应: /system/currentUser {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084658ms] [LOG] 发送请求: /setting/get {settingKey: sys_prompt} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084683ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084683ms] [LOG] 发送请求: /setting/get {settingKey: similarity_threshold} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084707ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084707ms] [LOG] 发送请求: /setting/get {settingKey: ai_api_key} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084707ms] [LOG] 发送请求: /setting/get {settingKey: ai_base_url} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084707ms] [LOG] 发送请求: /setting/get {settingKey: ai_model} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084721ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084721ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084721ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084721ms] [LOG] 发送请求: /setting/get {settingKey: ai_embedding_api_key} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084721ms] [LOG] 发送请求: /setting/get {settingKey: ai_embedding_base_url} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084721ms] [LOG] 发送请求: /setting/get {settingKey: ai_embedding_model} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084754ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084754ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084754ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084786ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_host} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084786ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_port} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084786ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_username} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084786ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_password} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084786ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_from} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084786ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_ssl} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084786ms] [LOG] 发送请求: /setting/get {settingKey: email_notify_ws_disconnect_enabled} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084786ms] [LOG] 发送请求: /setting/get {settingKey: email_notify_cookie_expire_enabled} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084823ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084824ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084824ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084824ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084824ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084825ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084825ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4084825ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4086154ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) @ http://localhost:12400/settings:0
+[ 4089914ms] [LOG] 发送请求: /backup/modules {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4089915ms] [LOG] 发送请求: /backup/log-dates undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4089930ms] [LOG] 收到响应: /backup/modules {code: 200, msg: 操作成功, data: Array(8)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4089932ms] [LOG] 收到响应: /backup/log-dates {code: 200, msg: 操作成功, data: Array(4)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4356371ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4356372ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4356402ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 401, msg: 账号已在其他设备登录} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4356408ms] [ERROR] Error: 账号已在其他设备登录
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1054
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async V (http://localhost:12400/assets/index-3uD-4fbo.js:1:1412)
+    at async Promise.all (index 1)
+    at async http://localhost:12400/assets/index-3uD-4fbo.js:1:2389 @ http://localhost:12400/assets/index-CHiMwVMP.js:1
+[ 4356409ms] [LOG] 收到响应: /account/list {code: 401, msg: 账号已在其他设备登录} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4356410ms] [ERROR] loadAccounts failed Error: 账号已在其他设备登录
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1054
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async w (http://localhost:12400/assets/index-3uD-4fbo.js:1:912)
+    at async Promise.all (index 0) @ http://localhost:12400/assets/index-3uD-4fbo.js:0
+[ 4356484ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4356489ms] [LOG] 发送请求: /login/checkUserExists undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4356521ms] [LOG] 收到响应: /login/checkUserExists {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4356522ms] [LOG] [Login] checkUserExists response: {"code":200,"msg":"操作成功","data":{"exists":true}} @ http://localhost:12400/assets/index-DhThOSxc.js:0
+[ 4356522ms] [LOG] [Login] mode set to: login @ http://localhost:12400/assets/index-DhThOSxc.js:0
+[ 4356629ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:12400/login:0
+[ 4357749ms] [LOG] 发送请求: /login/login {username: admin, password: admin123} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358054ms] [LOG] 收到响应: /login/login {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358077ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358091ms] [LOG] 发送请求: /dashboard/stats {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358091ms] [LOG] 发送请求: /data-panel/stats {date: 2026-09-16} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358091ms] [LOG] 发送请求: /data-panel/trend {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358151ms] [LOG] 收到响应: /data-panel/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358155ms] [LOG] 收到响应: /dashboard/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358248ms] [LOG] 收到响应: /data-panel/trend {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358249ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358249ms] [LOG] 发送请求: /data-panel/salesRevenue {dimension: day, startDate: 2026-09-03, endDate: 2026-09-17} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358270ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 307.9} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4358349ms] [LOG] 收到响应: /data-panel/salesRevenue {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4361251ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4361289ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 307.9} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4362711ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4362712ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4362759ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4362760ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 200, msg: 操作成功, data: Array(6)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4362936ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4364731ms] [LOG] 发送请求: /claude-skill/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4364731ms] [LOG] 发送请求: /claude-skill/status {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4364882ms] [LOG] 收到响应: /claude-skill/list {code: 200, msg: 操作成功, data: Array(6)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4364957ms] [LOG] 收到响应: /claude-skill/status {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365786ms] [LOG] 发送请求: /system/currentUser undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365822ms] [LOG] 收到响应: /system/currentUser {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365822ms] [LOG] 发送请求: /setting/get {settingKey: sys_prompt} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365840ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365840ms] [LOG] 发送请求: /setting/get {settingKey: similarity_threshold} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365852ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365852ms] [LOG] 发送请求: /setting/get {settingKey: ai_api_key} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365852ms] [LOG] 发送请求: /setting/get {settingKey: ai_base_url} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365852ms] [LOG] 发送请求: /setting/get {settingKey: ai_model} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365869ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365869ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365871ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365871ms] [LOG] 发送请求: /setting/get {settingKey: ai_embedding_api_key} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365871ms] [LOG] 发送请求: /setting/get {settingKey: ai_embedding_base_url} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365871ms] [LOG] 发送请求: /setting/get {settingKey: ai_embedding_model} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365887ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365887ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365887ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365915ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_host} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365915ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_port} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365915ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_username} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365915ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_password} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365915ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_from} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365915ms] [LOG] 发送请求: /setting/get {settingKey: email_smtp_ssl} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365915ms] [LOG] 发送请求: /setting/get {settingKey: email_notify_ws_disconnect_enabled} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365915ms] [LOG] 发送请求: /setting/get {settingKey: email_notify_cookie_expire_enabled} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365946ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365954ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365959ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365960ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365960ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365962ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365971ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4365971ms] [LOG] 收到响应: /setting/get {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4368580ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) @ http://localhost:12400/settings:0
+[ 4372342ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) @ http://localhost:12400/settings:0
+[ 4830557ms] [LOG] 发送请求: /backup/modules {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4830557ms] [LOG] 发送请求: /backup/log-dates undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4830760ms] [LOG] 收到响应: /backup/modules {code: 401, msg: 账号已在其他设备登录} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4830761ms] [ERROR] 获取备份模块列表失败: Error: 账号已在其他设备登录
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1054
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async ht (http://localhost:12400/assets/index-ajc55yEF.js:2:7643) @ http://localhost:12400/assets/index-ajc55yEF.js:1
+[ 4830763ms] [LOG] 收到响应: /backup/log-dates {code: 401, msg: 账号已在其他设备登录} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4830765ms] [ERROR] 获取日志日期列表失败: Error: 账号已在其他设备登录
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1054
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async St (http://localhost:12400/assets/index-ajc55yEF.js:2:7826) @ http://localhost:12400/assets/index-ajc55yEF.js:1
+[ 4830881ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4830895ms] [LOG] 发送请求: /login/checkUserExists undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4830982ms] [LOG] 收到响应: /login/checkUserExists {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4830982ms] [LOG] [Login] checkUserExists response: {"code":200,"msg":"操作成功","data":{"exists":true}} @ http://localhost:12400/assets/index-DhThOSxc.js:0
+[ 4830982ms] [LOG] [Login] mode set to: login @ http://localhost:12400/assets/index-DhThOSxc.js:0
+[ 4831093ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:12400/login:0
+[ 4832639ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4833002ms] [LOG] 发送请求: /login/login {username: admin, password: admin123} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834212ms] [LOG] 收到响应: /login/login {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834241ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834318ms] [LOG] 发送请求: /dashboard/stats {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834318ms] [LOG] 发送请求: /data-panel/stats {date: 2026-09-16} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834318ms] [LOG] 发送请求: /data-panel/trend {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834372ms] [LOG] 收到响应: /data-panel/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834372ms] [LOG] 收到响应: /data-panel/trend {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834374ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834374ms] [LOG] 发送请求: /data-panel/salesRevenue {dimension: day, startDate: 2026-09-03, endDate: 2026-09-17} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834447ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 307.9} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834502ms] [LOG] 收到响应: /data-panel/salesRevenue {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4834537ms] [LOG] 收到响应: /dashboard/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4835076ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4836848ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4836848ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4836864ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4837003ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 200, msg: 操作成功, data: Array(6)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4839734ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4839747ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4839747ms] [LOG] 发送请求: /items/list {xianyuAccountId: 1, pageNum: 1, pageSize: 20} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4839966ms] [LOG] 收到响应: /items/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4840835ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4840850ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4840851ms] [LOG] 发送请求: /msg/list {xianyuAccountId: 1, pageNum: 1, pageSize: 20, filterCurrentAccount: false} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4840891ms] [LOG] 收到响应: /msg/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4841062ms] [LOG] 发送请求: /items/list {xianyuAccountId: 1, pageNum: 1, pageSize: 20} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4841148ms] [LOG] 收到响应: /items/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4843586ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4843601ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4843601ms] [LOG] 发送请求: /kami-config/list undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4843653ms] [LOG] 收到响应: /kami-config/list {code: 200, msg: 操作成功, data: Array(1)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4843654ms] [LOG] 发送请求: /kami-config/item/query {kamiConfigId: 1, status: undefined, keyword: undefined} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4843677ms] [LOG] 收到响应: /kami-config/item/query {code: 200, msg: 操作成功, data: Array(0)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4861290ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4861314ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4861315ms] [LOG] 发送请求: /operation-log/query {accountId: 1, operationType: undefined, operationModule: undefined, operationStatus: undefined, page: 1} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 4869887ms] [LOG] 收到响应: /operation-log/query {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5134601ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5134601ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5134641ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5134663ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 200, msg: 操作成功, data: Array(6)} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5136162ms] [LOG] 发送请求: /items/list {xianyuAccountId: 1, pageNum: 1, pageSize: 100, onlyOnSale: false} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5136311ms] [LOG] 收到响应: /items/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5137488ms] [LOG] 发送请求: /claude-skill-binding/listWithSkill {accountId: 1, xyGoodsId: 1083028262019} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5137508ms] [LOG] 收到响应: /claude-skill-binding/listWithSkill {code: 500, message: class java.lang.String cannot be cast to class jav…er are in module java.base of loader 'bootstrap')} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[ 5137518ms] Error: class java.lang.String cannot be cast to class java.lang.Number (java.lang.String and java.lang.Number are in module java.base of loader 'bootstrap')
+    at http://localhost:12400/assets/index-CHiMwVMP.js:20:1187
+    at async en.request (http://localhost:12400/assets/index-CHiMwVMP.js:6:2123)
+    at async b (http://localhost:12400/assets/index-3uD-4fbo.js:1:1551)

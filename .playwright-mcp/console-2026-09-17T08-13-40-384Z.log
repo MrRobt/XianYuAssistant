@@ -1,0 +1,21 @@
+[     154ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     213ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     255ms] [LOG] 发送请求: /dashboard/stats {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     255ms] [LOG] 发送请求: /data-panel/stats {date: 2026-09-16} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     255ms] [LOG] 发送请求: /data-panel/trend {} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     659ms] [LOG] 收到响应: /data-panel/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     660ms] [LOG] 收到响应: /dashboard/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     732ms] [LOG] 收到响应: /data-panel/trend {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     737ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     737ms] [LOG] 发送请求: /data-panel/salesRevenue {dimension: day, startDate: 2026-09-03, endDate: 2026-09-17} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     754ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[     838ms] [LOG] 收到响应: /data-panel/salesRevenue {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    1369ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    3746ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    3771ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    6736ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    6750ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    9746ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[    9762ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   12747ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-CHiMwVMP.js:19
+[   12762ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-CHiMwVMP.js:19

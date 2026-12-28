@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	worktree = F:/code/XianYuAssistant
+	symlinks = false
+	ignorecase = true
+[user]
+	name = AI Codebase Manager
+	email = ai@codebase.local
+[init]
+	defaultBranch = master

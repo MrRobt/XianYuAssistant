@@ -1,0 +1,116 @@
+- generic [ref=f11e3]:
+  - generic [ref=f11e4]:
+    - button "☰" [ref=f11e5] [cursor=pointer]
+    - generic [ref=f11e7]: 仪表板
+  - main [ref=f11e13]:
+    - generic [ref=f11e14]:
+      - generic [ref=f11e15]:
+        - button "入门导航" [ref=f11e16] [cursor=pointer]
+        - button "数据面板" [ref=f11e23] [cursor=pointer]
+      - generic [ref=f11e28]:
+        - generic [ref=f11e29]:
+          - heading "数据面板" [level=1] [ref=f11e30]
+          - generic [ref=f11e31]:
+            - button "昨日" [ref=f11e32] [cursor=pointer]
+            - button "今日" [ref=f11e33] [cursor=pointer]
+        - generic [ref=f11e34]:
+          - generic [ref=f11e40]:
+            - generic [ref=f11e41]: "0"
+            - generic [ref=f11e42]: 订单数
+          - generic [ref=f11e47]:
+            - generic [ref=f11e48]: "0"
+            - generic [ref=f11e49]: 发货成功
+          - generic [ref=f11e54]:
+            - generic [ref=f11e55]: "0"
+            - generic [ref=f11e56]: 发货失败
+          - generic [ref=f11e65]:
+            - generic [ref=f11e66]: "0"
+            - generic [ref=f11e67]: AI回复
+        - generic [ref=f11e69]:
+          - generic [ref=f11e70]:
+            - generic [ref=f11e71]: 本助手为你打理销售额：
+            - generic [ref=f11e76] [cursor=pointer]
+          - generic [ref=f11e81]:
+            - generic [ref=f11e82]: ¥
+            - generic [ref=f11e83]: "0.00"
+        - generic [ref=f11e84]:
+          - generic [ref=f11e85]:
+            - generic [ref=f11e86]: 销售额趋势
+            - generic [ref=f11e88]:
+              - button "日" [ref=f11e89] [cursor=pointer]
+              - button "周" [ref=f11e90] [cursor=pointer]
+              - button "月" [ref=f11e91] [cursor=pointer]
+          - generic [ref=f11e92]:
+            - generic [ref=f11e93]:
+              - button "近15天" [ref=f11e94] [cursor=pointer]
+              - button "近1月" [ref=f11e95] [cursor=pointer]
+            - generic [ref=f11e96]: ~
+          - generic [ref=f11e97]:
+            - generic [ref=f11e98]: 区间销售额合计
+            - generic [ref=f11e99]: ¥0.00
+          - generic [ref=f11e100]:
+            - img [ref=f11e102]:
+              - generic [ref=f11e103]: "0"
+              - generic [ref=f11e104]: "0.2"
+              - generic [ref=f11e105]: "0.4"
+              - generic [ref=f11e106]: "0.6"
+              - generic [ref=f11e107]: "0.8"
+              - generic [ref=f11e108]: "1"
+              - generic [ref=f11e109]: 9/3
+              - generic [ref=f11e110]: 9/4
+              - generic [ref=f11e111]: 9/5
+              - generic [ref=f11e112]: 9/6
+              - generic [ref=f11e113]: 9/7
+              - generic [ref=f11e114]: 9/8
+              - generic [ref=f11e115]: 9/9
+              - generic [ref=f11e116]: 9/10
+              - generic [ref=f11e117]: 9/11
+              - generic [ref=f11e118]: 9/12
+              - generic [ref=f11e119]: 9/13
+              - generic [ref=f11e120]: 9/14
+              - generic [ref=f11e121]: 9/15
+              - generic [ref=f11e122]: 9/16
+              - generic [ref=f11e123]: 9/17
+              - generic [ref=f11e124] [cursor=pointer]
+              - generic [ref=f11e125] [cursor=pointer]
+              - generic [ref=f11e126] [cursor=pointer]
+              - generic [ref=f11e127] [cursor=pointer]
+              - generic [ref=f11e128] [cursor=pointer]
+              - generic [ref=f11e129] [cursor=pointer]
+              - generic [ref=f11e130] [cursor=pointer]
+              - generic [ref=f11e131] [cursor=pointer]
+              - generic [ref=f11e132] [cursor=pointer]
+              - generic [ref=f11e133] [cursor=pointer]
+              - generic [ref=f11e134] [cursor=pointer]
+              - generic [ref=f11e135] [cursor=pointer]
+              - generic [ref=f11e136] [cursor=pointer]
+              - generic [ref=f11e137] [cursor=pointer]
+              - generic [ref=f11e138] [cursor=pointer]
+            - generic [ref=f11e139]: 销售额
+        - generic [ref=f11e142]:
+          - generic [ref=f11e143]:
+            - generic [ref=f11e144]:
+              - generic [ref=f11e145]: 发货情况
+              - generic [ref=f11e146]:
+                - button "柱状" [ref=f11e147] [cursor=pointer]
+                - button "折线" [ref=f11e148] [cursor=pointer]
+            - generic [ref=f11e149]:
+              - generic [ref=f11e150]:
+                - generic [ref=f11e152]: 成功
+                - generic [ref=f11e153]: "0"
+              - generic [ref=f11e154]:
+                - generic [ref=f11e156]: 失败
+                - generic [ref=f11e157]: "0"
+            - generic [ref=f11e159]:
+              - text: 成功率
+              - strong [ref=f11e160]: 0%
+          - generic [ref=f11e161]:
+            - generic [ref=f11e162]:
+              - generic [ref=f11e163]: AI自动回复
+              - generic [ref=f11e164]:
+                - button "柱状" [ref=f11e165] [cursor=pointer]
+                - button "折线" [ref=f11e166] [cursor=pointer]
+            - generic [ref=f11e171]:
+              - generic [ref=f11e172]: "0"
+              - generic [ref=f11e173]: 条回复
+            - generic [ref=f11e174]: 当日AI自动回复条数

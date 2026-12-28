@@ -132,4 +132,53 @@ public interface XianyuChatMessageMapper {
             "ORDER BY message_time DESC " +
             "LIMIT #{limit} OFFSET #{offset}")
     List<XianyuChatMessage> findRecentBySId(@Param("sId") String sId, @Param("limit") int limit, @Param("offset") int offset);
+
+    /**
+     * 聚合某账号下聊过的买家（按 accountId + xyGoodsId + senderUserId 聚合，
+     * 取最近一条的昵称 + 最新消息时间 + 消息总数）
+     *
+     * <p>过滤掉卖家自己的消息（content_type=1 且 sender_user_id != ownUserId）。
+     * 用于"买家 CLI 绑定"页面让用户从历史聊过的买家里直接挑，不用手填 userId。</p>
+     *
+     * @param accountId 账号ID（必选）
+     * @param xyGoodsId 商品ID（可选；空则聚合该账号下所有商品的买家）
+     * @param ownUserId 卖家自己的 userId（必填，用于排除自聊）
+     * @return 候选买家列表（已按最新消息时间倒序）
+     */
+    @Select("<script>" +
+            "SELECT xy_goods_id AS xyGoodsId, " +
+            "       sender_user_id AS senderUserId, " +
+            "       (SELECT sender_user_name FROM xianyu_chat_message m2 " +
+            "        WHERE m2.xianyu_account_id = m1.xianyu_account_id " +
+            "          AND m2.xy_goods_id = m1.xy_goods_id " +
+            "          AND m2.sender_user_id = m1.sender_user_id " +
+            "        ORDER BY m2.message_time DESC LIMIT 1) AS senderUserName, " +
+            "       MAX(message_time) AS lastMessageTime, " +
+            "       COUNT(*) AS messageCount " +
+            "FROM xianyu_chat_message m1 " +
+            "WHERE xianyu_account_id = #{accountId} " +
+            "  AND content_type = 1 " +
+            "  AND sender_user_id IS NOT NULL AND sender_user_id != '' " +
+            "  AND sender_user_id != #{ownUserId} " +
+            "<if test='xyGoodsId != null and xyGoodsId != \"\"'>" +
+            "  AND xy_goods_id = #{xyGoodsId} " +
+            "</if>" +
+            "GROUP BY xy_goods_id, sender_user_id " +
+            "ORDER BY lastMessageTime DESC " +
+            "LIMIT 200" +
+            "</script>")
+    List<BuyerCandidate> aggregateCandidates(@Param("accountId") Long accountId,
+                                             @Param("xyGoodsId") String xyGoodsId,
+                                             @Param("ownUserId") String ownUserId);
+
+    /**
+     * 候选买家 VO（聚合查询结果）
+     */
+    class BuyerCandidate {
+        public String xyGoodsId;
+        public String senderUserId;
+        public String senderUserName;
+        public Long lastMessageTime;
+        public Integer messageCount;
+    }
 }

@@ -1,0 +1,31 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - button "☰" [ref=f4e5] [cursor=pointer]
+      - generic [ref=f4e7]: 闲鱼自动化
+    - main [ref=f4e10]:
+      - generic [ref=f4e11]:
+        - generic [ref=f4e12]:
+          - heading "Claude 技能目录" [level=2] [ref=f4e13]
+          - paragraph [ref=f4e14]: 为已购商品绑定 Claude 技能，让 Claude 真正帮买家完成服务（售前仍走 DeepSeek）
+        - generic [ref=f4e15]:
+          - button "+ 新增技能" [ref=f4e16] [cursor=pointer]
+          - button "刷新" [ref=f4e17] [cursor=pointer]
+        - table [ref=f4e18]:
+          - rowgroup [ref=f4e19]:
+            - row [ref=f4e20]:
+              - columnheader "ID" [ref=f4e21]
+              - columnheader "Code" [ref=f4e22]
+              - columnheader "名称" [ref=f4e23]
+              - columnheader "类型" [ref=f4e24]
+              - columnheader "默认模型" [ref=f4e25]
+              - columnheader "工具数" [ref=f4e26]
+              - columnheader "最大工具调用" [ref=f4e27]
+              - columnheader "最大消息" [ref=f4e28]
+              - columnheader "状态" [ref=f4e29]
+              - columnheader "内置" [ref=f4e30]
+              - columnheader "操作" [ref=f4e31]
+          - rowgroup
+  - generic:
+    - generic [ref=f4e32]: No static resource api/claude-skill/status.
+    - generic [ref=f4e37]: No static resource api/claude-skill/list.

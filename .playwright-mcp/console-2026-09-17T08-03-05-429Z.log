@@ -1,0 +1,39 @@
+[      58ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      69ms] [LOG] 发送请求: /claude-skill/list {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      69ms] [LOG] 发送请求: /claude-skill/status {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     103ms] [LOG] 收到响应: /claude-skill/list {code: 401, msg: 账号已在其他设备登录} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     106ms] [ERROR] Error: 账号已在其他设备登录
+    at http://localhost:12400/assets/index-B_5elE_d.js:20:1054
+    at async en.request (http://localhost:12400/assets/index-B_5elE_d.js:6:2123)
+    at async Promise.all (index 0)
+    at async k (http://localhost:12400/assets/index-CJ7T5Zlo.js:1:1059) @ http://localhost:12400/assets/index-B_5elE_d.js:1
+[     107ms] [LOG] 收到响应: /claude-skill/status {code: 401, msg: 账号已在其他设备登录} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     167ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     200ms] [LOG] 发送请求: /login/checkUserExists undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     232ms] [LOG] 收到响应: /login/checkUserExists {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     232ms] [LOG] [Login] checkUserExists response: {"code":200,"msg":"操作成功","data":{"exists":true}} @ http://localhost:12400/assets/index-BYksASAO.js:0
+[     232ms] [LOG] [Login] mode set to: login @ http://localhost:12400/assets/index-BYksASAO.js:0
+[     341ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:12400/login:0
+[     726ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50302ms] [LOG] 发送请求: /login/login {username: admin, password: admin123} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50503ms] [LOG] 收到响应: /login/login {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50542ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50580ms] [LOG] 发送请求: /dashboard/stats {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50580ms] [LOG] 发送请求: /data-panel/stats {date: 2026-09-16} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50580ms] [LOG] 发送请求: /data-panel/trend {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50590ms] [LOG] 收到响应: /data-panel/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50590ms] [LOG] 收到响应: /data-panel/trend {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50593ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50593ms] [LOG] 发送请求: /data-panel/salesRevenue {dimension: day, startDate: 2026-09-03, endDate: 2026-09-17} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50611ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50634ms] [LOG] 收到响应: /dashboard/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   50693ms] [LOG] 收到响应: /data-panel/salesRevenue {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   51615ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   53598ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   53630ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   56592ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   56607ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   59596ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   59616ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   62595ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   62616ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19

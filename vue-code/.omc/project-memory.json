@@ -1,0 +1,159 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1789632960388,
+  "projectRoot": "F:\\code\\XianYuAssistant\\vue-code",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": "^20.19.0 || >=22.12.0",
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "vue",
+        "version": "3.5.22",
+        "category": "frontend"
+      },
+      {
+        "name": "vite",
+        "version": "7.1.11",
+        "category": "build"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": "Node.js 20.19.0||22.12.0"
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": "npm run lint",
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "vite",
+      "build": "run-p type-check \"build-only {@}\" --",
+      "build:spring": "vite build",
+      "preview": "vite preview",
+      "build-only": "vite build",
+      "type-check": "vue-tsc --build",
+      "lint": "eslint . --fix --cache"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": "type-based"
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "public",
+      "src"
+    ],
+    "gitBranches": {
+      "defaultBranch": "master",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 3,
+      "lastAccessed": 1789632960300,
+      "keyFiles": [
+        "cookieGet.png",
+        "favicon.ico",
+        "tokenGet.png"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 2,
+      "lastAccessed": 1789632960328,
+      "keyFiles": [
+        "App.vue",
+        "main.ts"
+      ]
+    },
+    "src\\api": {
+      "path": "src\\api",
+      "purpose": "API routes",
+      "fileCount": 20,
+      "lastAccessed": 1789632960329,
+      "keyFiles": [
+        "account.ts",
+        "ai.ts",
+        "auth.ts"
+      ]
+    },
+    "src\\assets": {
+      "path": "src\\assets",
+      "purpose": "Static assets",
+      "fileCount": 4,
+      "lastAccessed": 1789632960330,
+      "keyFiles": [
+        "base.css",
+        "logo.svg",
+        "main.css"
+      ]
+    },
+    "src\\components": {
+      "path": "src\\components",
+      "purpose": "UI components",
+      "fileCount": 5,
+      "lastAccessed": 1789632960330,
+      "keyFiles": [
+        "HelloWorld.vue",
+        "ImageUploader.vue",
+        "MultiImageUploader.vue"
+      ]
+    },
+    "src\\types": {
+      "path": "src\\types",
+      "purpose": "Type definitions",
+      "fileCount": 1,
+      "lastAccessed": 1789632960330,
+      "keyFiles": [
+        "index.ts"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/api/goods.ts",
+      "accessCount": 1,
+      "lastAccessed": 1789632980577,
+      "type": "file"
+    },
+    {
+      "path": "src/api/account.ts",
+      "accessCount": 1,
+      "lastAccessed": 1789632980817,
+      "type": "file"
+    },
+    {
+      "path": "C:/Users/djs/AppData/Local/Temp/dump.py",
+      "accessCount": 1,
+      "lastAccessed": 1789633054294,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

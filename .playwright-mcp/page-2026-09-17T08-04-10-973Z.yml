@@ -1,0 +1,18 @@
+- generic [ref=f8e3]:
+  - generic [ref=f8e4]:
+    - button "☰" [ref=f8e5] [cursor=pointer]
+    - generic [ref=f8e7]: 闲鱼自动化
+  - main [ref=f8e10]:
+    - generic [ref=f8e11]:
+      - generic [ref=f8e12]:
+        - heading "商品 Claude 技能绑定" [level=2] [ref=f8e13]
+        - paragraph [ref=f8e14]: 买家拍下并付款后，对应商品绑定的 Claude 技能才会激活
+      - generic [ref=f8e15]:
+        - generic [ref=f8e16]:
+          - generic [ref=f8e17]: 账号
+          - combobox [ref=f8e18]:
+            - option "请选择" [selected]
+        - generic [ref=f8e19]:
+          - generic [ref=f8e20]: 商品
+          - combobox [disabled] [ref=f8e21]:
+            - option "请选择" [selected]

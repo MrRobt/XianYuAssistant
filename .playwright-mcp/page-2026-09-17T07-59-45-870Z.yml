@@ -1,0 +1,86 @@
+- generic [ref=f3e3]:
+  - generic [ref=f3e4]:
+    - button "☰" [ref=f3e5] [cursor=pointer]
+    - generic [ref=f3e7]: 仪表板
+  - main [ref=f3e13]:
+    - generic [ref=f3e14]:
+      - generic [ref=f3e15]:
+        - button "入门导航" [ref=f3e16] [cursor=pointer]
+        - button "数据面板" [ref=f3e23] [cursor=pointer]
+      - generic [ref=f3e28]:
+        - generic [ref=f3e29]:
+          - heading "数据面板" [level=1] [ref=f3e30]
+          - generic [ref=f3e31]:
+            - button "昨日" [ref=f3e32] [cursor=pointer]
+            - button "今日" [ref=f3e33] [cursor=pointer]
+        - generic [ref=f3e34]:
+          - generic [ref=f3e40]:
+            - generic [ref=f3e41]: "0"
+            - generic [ref=f3e42]: 订单数
+          - generic [ref=f3e47]:
+            - generic [ref=f3e48]: "0"
+            - generic [ref=f3e49]: 发货成功
+          - generic [ref=f3e54]:
+            - generic [ref=f3e55]: "0"
+            - generic [ref=f3e56]: 发货失败
+          - generic [ref=f3e65]:
+            - generic [ref=f3e66]: "0"
+            - generic [ref=f3e67]: AI回复
+        - generic [ref=f3e69]:
+          - generic [ref=f3e70]:
+            - generic [ref=f3e71]: 本助手为你打理销售额：
+            - generic [ref=f3e76] [cursor=pointer]
+          - generic [ref=f3e81]:
+            - generic [ref=f3e82]: ¥
+            - generic [ref=f3e83]: "0.00"
+        - generic [ref=f3e84]:
+          - generic [ref=f3e85]:
+            - generic [ref=f3e86]: 销售额趋势
+            - generic [ref=f3e88]:
+              - button "日" [ref=f3e89] [cursor=pointer]
+              - button "周" [ref=f3e90] [cursor=pointer]
+              - button "月" [ref=f3e91] [cursor=pointer]
+          - generic [ref=f3e92]:
+            - generic [ref=f3e93]:
+              - button "近15天" [ref=f3e94] [cursor=pointer]
+              - button "近1月" [ref=f3e95] [cursor=pointer]
+            - generic [ref=f3e96]: ~
+          - generic [ref=f3e97]:
+            - generic [ref=f3e98]: 区间销售额合计
+            - generic [ref=f3e99]: ¥0.00
+          - generic [ref=f3e100]:
+            - img [ref=f3e102]:
+              - generic [ref=f3e103]: "0"
+              - generic [ref=f3e104]: "0.2"
+              - generic [ref=f3e105]: "0.4"
+              - generic [ref=f3e106]: "0.6"
+              - generic [ref=f3e107]: "0.8"
+              - generic [ref=f3e108]: "1"
+            - generic [ref=f3e109]: 销售额
+        - generic [ref=f3e112]:
+          - generic [ref=f3e113]:
+            - generic [ref=f3e114]:
+              - generic [ref=f3e115]: 发货情况
+              - generic [ref=f3e116]:
+                - button "柱状" [ref=f3e117] [cursor=pointer]
+                - button "折线" [ref=f3e118] [cursor=pointer]
+            - generic [ref=f3e119]:
+              - generic [ref=f3e120]:
+                - generic [ref=f3e122]: 成功
+                - generic [ref=f3e123]: "0"
+              - generic [ref=f3e124]:
+                - generic [ref=f3e126]: 失败
+                - generic [ref=f3e127]: "0"
+            - generic [ref=f3e129]:
+              - text: 成功率
+              - strong [ref=f3e130]: 0%
+          - generic [ref=f3e131]:
+            - generic [ref=f3e132]:
+              - generic [ref=f3e133]: AI自动回复
+              - generic [ref=f3e134]:
+                - button "柱状" [ref=f3e135] [cursor=pointer]
+                - button "折线" [ref=f3e136] [cursor=pointer]
+            - generic [ref=f3e141]:
+              - generic [ref=f3e142]: "0"
+              - generic [ref=f3e143]: 条回复
+            - generic [ref=f3e144]: 当日AI自动回复条数

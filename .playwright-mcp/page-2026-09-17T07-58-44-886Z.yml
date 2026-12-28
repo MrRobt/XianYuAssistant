@@ -1,0 +1,16 @@
+- generic [ref=f1e5]:
+  - generic [ref=f1e6]:
+    - generic [ref=f1e7]: 闲
+    - generic [ref=f1e8]: XianYuAssistant
+  - generic [ref=f1e9]:
+    - heading "登录" [level=2] [ref=f1e10]
+    - paragraph [ref=f1e11]: 请输入账号密码登录
+    - generic [ref=f1e12]:
+      - generic [ref=f1e13]: 账号
+      - textbox "请输入账号" [ref=f1e15]
+    - generic [ref=f1e16]:
+      - generic [ref=f1e17]: 密码
+      - generic [ref=f1e18]:
+        - textbox "请输入密码" [ref=f1e19]
+        - button "显示" [ref=f1e20] [cursor=pointer]
+    - button "登录" [ref=f1e21] [cursor=pointer]

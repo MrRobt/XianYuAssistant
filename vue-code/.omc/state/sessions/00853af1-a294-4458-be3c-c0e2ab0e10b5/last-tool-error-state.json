@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"TOKEN=$(curl -s -X POST http://localhost:12400/api/login/login -H \\\"Content-Type: application/json\\\" -d '{\\\"username\\\":\\\"admin\\\",\\\"password\\\":\\\"admin123\\\"}' | sed -n 's/.*\\\"token\\\":\\\"\\\\([^...",
+  "error": "Exit code 49",
+  "timestamp": "2026-09-17T09:26:33.355Z",
+  "retry_count": 1
+}

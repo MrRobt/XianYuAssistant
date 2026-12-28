@@ -1,0 +1,4 @@
+[      51ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      72ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      95ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 200, msg: 操作成功, data: Array(1)} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     555ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19

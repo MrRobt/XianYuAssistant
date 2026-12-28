@@ -54,6 +54,22 @@ const onSelect = (index: string) => {
       <svg style="width:18px;height:18px;margin-right:8px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4L22 2z"/></svg>
       <span>自动回复</span>
     </router-link>
+    <router-link to="/claude-skill" class="nav-menu-item" active-class="nav-menu-item--active" @click="onSelect('/claude-skill')">
+      <svg style="width:18px;height:18px;margin-right:8px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v1H7a3 3 0 0 0-3 3v3a3 3 0 0 0 1 2.2V17a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-2.8a3 3 0 0 0 1-2.2V9a3 3 0 0 0-3-3h-2V5a3 3 0 0 0-3-3z"/><circle cx="12" cy="12" r="2"/></svg>
+      <span>Claude 技能</span>
+    </router-link>
+    <router-link to="/claude-skill-binding" class="nav-menu-item" active-class="nav-menu-item--active" @click="onSelect('/claude-skill-binding')">
+      <svg style="width:18px;height:18px;margin-right:8px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      <span>Claude 技能绑定</span>
+    </router-link>
+    <router-link to="/buyer-cli-binding" class="nav-menu-item" active-class="nav-menu-item--active" @click="onSelect('/buyer-cli-binding')">
+      <svg style="width:18px;height:18px;margin-right:8px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 11l-3 3-2-2"/></svg>
+      <span>买家 CLI 绑定</span>
+    </router-link>
+    <router-link to="/claude-sessions" class="nav-menu-item" active-class="nav-menu-item--active" @click="onSelect('/claude-sessions')">
+      <svg style="width:18px;height:18px;margin-right:8px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Claude 会话记录</span>
+    </router-link>
 
     <div class="nav-menu-divider"><span class="nav-menu-divider-text">系统</span></div>
 

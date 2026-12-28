@@ -1,0 +1,397 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1792292373143,
+  "projectRoot": "F:\\code\\XianYuAssistant",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Java",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pom.xml"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "src"
+    ],
+    "gitBranches": {
+      "defaultBranch": "master",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 0,
+      "lastAccessed": 1792292373100,
+      "keyFiles": []
+    },
+    "runtime": {
+      "path": "runtime",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1792292373100,
+      "keyFiles": [
+        "app.jar.new"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1792292373100,
+      "keyFiles": []
+    },
+    "target": {
+      "path": "target",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1792292373101,
+      "keyFiles": [
+        "XianYuAssistant-2.0.3.jar",
+        "XianYuAssistant-2.0.3.jar.original"
+      ]
+    },
+    "vue-code": {
+      "path": "vue-code",
+      "purpose": null,
+      "fileCount": 20,
+      "lastAccessed": 1792292373101,
+      "keyFiles": [
+        "build-to-spring.bat",
+        "DEPLOYMENT.md",
+        "env.d.ts",
+        "eslint.config.ts",
+        "index.html"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "",
+      "accessCount": 20,
+      "lastAccessed": 1789625010228,
+      "type": "directory"
+    },
+    {
+      "path": "src/main/resources/sql/schema.sql",
+      "accessCount": 11,
+      "lastAccessed": 1789739479503,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/impl/SysSettingServiceImpl.java",
+      "accessCount": 8,
+      "lastAccessed": 1789624991336,
+      "type": "file"
+    },
+    {
+      "path": "src/main/resources/application.yaml",
+      "accessCount": 7,
+      "lastAccessed": 1792292404397,
+      "type": "file"
+    },
+    {
+      "path": "src",
+      "accessCount": 6,
+      "lastAccessed": 1789615122956,
+      "type": "directory"
+    },
+    {
+      "path": "pom.xml",
+      "accessCount": 6,
+      "lastAccessed": 1789628138676,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java",
+      "accessCount": 5,
+      "lastAccessed": 1789615135475,
+      "type": "directory"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/mapper/XianyuGoodsOrderMapper.java",
+      "accessCount": 5,
+      "lastAccessed": 1789628108715,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/event/chatMessageEvent/ChatMessageData.java",
+      "accessCount": 5,
+      "lastAccessed": 1789735692287,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/config/rag/DynamicAIChatClientManager.java",
+      "accessCount": 4,
+      "lastAccessed": 1789624319684,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/event/chatMessageEvent/lister/ChatMessageEventAutoReplyListener.java",
+      "accessCount": 4,
+      "lastAccessed": 1789628246075,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/controller/AIChatController.java",
+      "accessCount": 4,
+      "lastAccessed": 1789629003476,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/event/chatMessageEvent/ChatMessageReceivedEvent.java",
+      "accessCount": 4,
+      "lastAccessed": 1789735703139,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/controller/LoginController.java",
+      "accessCount": 4,
+      "lastAccessed": 1789737894253,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/impl/AIServiceImpl.java",
+      "accessCount": 3,
+      "lastAccessed": 1789615104246,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/reply/ReplyStrategyResolver.java",
+      "accessCount": 3,
+      "lastAccessed": 1789623461070,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/reply/AIReplyStrategy.java",
+      "accessCount": 3,
+      "lastAccessed": 1789623461258,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/entity/XianyuGoodsConfig.java",
+      "accessCount": 3,
+      "lastAccessed": 1789623466815,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/AIService.java",
+      "accessCount": 3,
+      "lastAccessed": 1789628114000,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/impl/AutoReplyServiceImpl.java",
+      "accessCount": 3,
+      "lastAccessed": 1789628147660,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/event/chatMessageEvent/lister/ChatMessageEventAutoDeliveryListener.java",
+      "accessCount": 3,
+      "lastAccessed": 1789628226908,
+      "type": "file"
+    },
+    {
+      "path": "vue-code/src",
+      "accessCount": 2,
+      "lastAccessed": 1789615118884,
+      "type": "directory"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/reply/ReplyStrategy.java",
+      "accessCount": 2,
+      "lastAccessed": 1789623460800,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/entity/XianyuGoodsOrder.java",
+      "accessCount": 2,
+      "lastAccessed": 1789623466629,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/entity/bo/AutoReplyTriggerContext.java",
+      "accessCount": 2,
+      "lastAccessed": 1789623475493,
+      "type": "file"
+    },
+    {
+      "path": "vue-code/src/api/ai.ts",
+      "accessCount": 2,
+      "lastAccessed": 1789623479689,
+      "type": "file"
+    },
+    {
+      "path": "vue-code/src/views/goods/index.vue",
+      "accessCount": 2,
+      "lastAccessed": 1789623483074,
+      "type": "file"
+    },
+    {
+      "path": "vue-code/src/views/goods/useGoodsManager.ts",
+      "accessCount": 2,
+      "lastAccessed": 1789623493789,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/SysSettingService.java",
+      "accessCount": 2,
+      "lastAccessed": 1789638941520,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/controller/SysSettingController.java",
+      "accessCount": 2,
+      "lastAccessed": 1789738279915,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 1,
+      "lastAccessed": 1789568962965,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/controller/dto/PutNewDataToRAGReqDTO.java",
+      "accessCount": 1,
+      "lastAccessed": 1789568975297,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/controller/ItemController.java",
+      "accessCount": 1,
+      "lastAccessed": 1789568991552,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/AuthService.java",
+      "accessCount": 1,
+      "lastAccessed": 1789568995878,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/impl/AuthServiceImpl.java",
+      "accessCount": 1,
+      "lastAccessed": 1789569000859,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/controller/dto/UpdateAutoReplyReqDTO.java",
+      "accessCount": 1,
+      "lastAccessed": 1789569384605,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/exception/GlobalExceptionHandler.java",
+      "accessCount": 1,
+      "lastAccessed": 1789569475577,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/config/rag/DynamicVectorStoreManager.java",
+      "accessCount": 1,
+      "lastAccessed": 1789615080897,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/bo/RAGReplyResult.java",
+      "accessCount": 1,
+      "lastAccessed": 1789615085031,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/entity/XianyuSysSetting.java",
+      "accessCount": 1,
+      "lastAccessed": 1789615085526,
+      "type": "file"
+    },
+    {
+      "path": "vue-code/src/views/auto-reply/useAutoReply.ts",
+      "accessCount": 1,
+      "lastAccessed": 1789615091042,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/entity/XianyuOrder.java",
+      "accessCount": 1,
+      "lastAccessed": 1789615096359,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/service/PendingOrderPollService.java",
+      "accessCount": 1,
+      "lastAccessed": 1789615098276,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/mapper/XianyuOrderMapper.java",
+      "accessCount": 1,
+      "lastAccessed": 1789615102091,
+      "type": "file"
+    },
+    {
+      "path": "src/main/resources/sql",
+      "accessCount": 1,
+      "lastAccessed": 1789615108623,
+      "type": "directory"
+    },
+    {
+      "path": "vue-code",
+      "accessCount": 1,
+      "lastAccessed": 1789615109593,
+      "type": "directory"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/mapper/XianyuSysSettingMapper.java",
+      "accessCount": 1,
+      "lastAccessed": 1789615112345,
+      "type": "file"
+    },
+    {
+      "path": "src/main/resources",
+      "accessCount": 1,
+      "lastAccessed": 1789615118479,
+      "type": "directory"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/websocket/WebSocketMessageRouter.java",
+      "accessCount": 1,
+      "lastAccessed": 1789615119028,
+      "type": "file"
+    },
+    {
+      "path": "src/main/java/com/feijimiao/xianyuassistant/websocket/handler",
+      "accessCount": 1,
+      "lastAccessed": 1789615122415,
+      "type": "directory"
+    }
+  ],
+  "userDirectives": []
+}

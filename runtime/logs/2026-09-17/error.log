@@ -1,0 +1,1073 @@
+2026-09-17 09:47:25.136 [http-nio-12400-exec-1] ERROR c.f.xianyuassistant.controller.LoginController - 登录失败
+java.lang.RuntimeException: 用户名或密码错误
+	at com.feijimiao.xianyuassistant.service.impl.AuthServiceImpl.login(AuthServiceImpl.java:104)
+	at com.feijimiao.xianyuassistant.controller.LoginController.login(LoginController.java:118)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Unknown Source)
+2026-09-17 10:54:18.082 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:54:44.524 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:55:10.206 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:55:35.638 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:56:04.852 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:56:30.466 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:56:56.275 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:57:21.631 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:57:47.151 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:58:12.534 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:58:39.231 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:59:04.771 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:59:30.207 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 10:59:55.598 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:00:22.241 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:00:48.144 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:01:14.649 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:01:40.611 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:02:05.984 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:02:31.345 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:03:00.748 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:03:27.896 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:03:53.533 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:04:19.169 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:04:44.516 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:05:09.884 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:05:35.362 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:06:02.245 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:06:27.599 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:06:53.099 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:07:18.442 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:07:43.779 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:08:09.242 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:08:36.192 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:09:01.555 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:09:26.998 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:09:52.360 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:10:17.741 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:10:43.375 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:11:10.960 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:11:36.310 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:12:01.763 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:12:27.209 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:12:53.140 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:13:18.576 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:13:45.229 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:14:10.622 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:14:36.069 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:15:01.434 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:15:27.118 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:15:52.580 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:16:18.983 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:16:44.642 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:17:10.127 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:17:35.482 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:18:01.852 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:18:27.518 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:18:54.850 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:19:20.217 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:19:45.661 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:20:11.023 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:20:37.084 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:21:18.866 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:21:44.643 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:22:10.008 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:22:37.551 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:23:02.928 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:23:28.282 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:23:54.864 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:24:22.253 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:24:47.615 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:25:14.068 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:25:44.251 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:26:11.699 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:26:37.288 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:27:02.647 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:27:27.995 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:27:53.463 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:28:18.816 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:28:45.442 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:29:10.917 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:29:36.290 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:30:01.663 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:30:28.396 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:30:53.766 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:31:21.656 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:31:47.983 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:32:13.332 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:32:38.679 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:33:04.126 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:33:29.486 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:33:56.857 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:34:23.047 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:34:49.436 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:35:14.792 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:35:40.220 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:36:05.579 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:36:34.254 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:36:59.730 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:37:25.141 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:37:50.514 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:38:16.158 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:38:41.640 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:39:11.724 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:39:37.262 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:40:02.616 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:40:27.984 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:40:53.466 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:41:19.187 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:41:46.361 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:42:14.946 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:42:40.298 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:43:05.677 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:43:31.393 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:43:58.364 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:44:27.578 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:44:53.760 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:45:19.150 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:45:44.527 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:46:09.976 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:46:35.361 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:47:02.025 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:47:27.752 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:47:53.107 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:48:18.454 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:48:45.202 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:49:10.585 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:49:38.158 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:50:03.824 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:50:29.233 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:50:56.180 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:51:23.086 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:51:48.600 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:52:15.273 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:52:41.138 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:53:06.716 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:53:32.375 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:53:58.459 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:54:23.863 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:54:50.957 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:55:18.097 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:55:43.480 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:56:10.835 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:56:36.973 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:57:06.526 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:59:24.983 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 11:59:50.407 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:00:16.710 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:00:43.611 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:01:10.793 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:01:36.379 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:02:05.156 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:02:30.627 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:02:56.362 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:03:23.408 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:03:48.794 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:04:14.242 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:04:41.510 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:05:08.929 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:05:34.313 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:06:00.454 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:06:25.794 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:06:51.184 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:07:18.192 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:07:43.605 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:08:08.950 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:08:34.401 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:08:59.791 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:09:25.139 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:09:52.659 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:10:18.463 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:10:43.871 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:11:10.200 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:11:35.620 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:12:01.062 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:12:31.308 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:12:56.968 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:13:23.009 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:13:50.800 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:14:16.203 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:14:41.631 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:15:08.766 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:15:35.126 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:16:00.613 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:16:27.424 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:16:52.838 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:17:18.570 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:17:48.180 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:18:13.572 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:18:38.965 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:19:04.503 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:19:29.910 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:19:56.380 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:20:26.393 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:20:51.790 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:21:17.185 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:21:42.674 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:22:08.012 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:22:34.490 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:23:02.791 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:23:28.299 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:23:54.467 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:24:23.436 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:24:48.837 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:25:14.242 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:25:41.790 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:26:08.165 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:26:34.625 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:27:02.182 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:27:28.636 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:27:55.507 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:28:22.800 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:28:48.246 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:29:16.001 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:29:42.051 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:30:08.471 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:30:34.883 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:31:04.306 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:31:29.718 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:32:00.359 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:32:26.604 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:32:52.667 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:33:18.054 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:33:44.765 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:34:10.150 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:34:48.627 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:35:14.203 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:35:41.671 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:36:08.483 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:36:34.025 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:37:00.200 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:37:25.678 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:37:51.363 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:38:18.116 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:38:45.741 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:39:17.964 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:39:44.331 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:40:10.444 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:40:38.592 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:41:04.310 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:41:32.756 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:41:58.404 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:42:24.288 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:42:49.707 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:43:16.592 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:43:41.996 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:44:08.854 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:44:36.531 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:45:02.357 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:45:27.709 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:45:53.478 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:46:19.166 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:46:46.069 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:47:11.780 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:47:37.629 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:48:03.647 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:48:30.091 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:48:56.474 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:49:22.976 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:49:48.971 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:50:15.116 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:50:44.201 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:51:12.589 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:51:37.959 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:52:05.227 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:52:31.949 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:53:07.145 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:53:33.524 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:53:59.477 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:54:26.483 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:54:52.924 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:55:21.332 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:55:46.763 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:56:12.161 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:56:39.091 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:57:05.715 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:57:31.139 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:57:57.619 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:58:26.759 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:58:54.687 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:59:20.467 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 12:59:47.867 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:00:17.558 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:00:44.408 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:01:09.769 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:01:35.632 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:02:01.361 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:02:27.857 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:02:53.587 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:03:24.945 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:03:50.902 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:04:16.300 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:04:43.759 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:05:09.208 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:05:36.223 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:06:36.798 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:07:02.172 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:07:32.208 [scheduling-1] ERROR c.feijimiao.xianyuassistant.utils.HttpClientUtils - HTTP POST请求失败(带响应头): url=https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/?t=1789650447195&v=1.0&sessionOption=AutoLoginOnly&dataType=json&valueType=string&sign=7cbe62c70251f7e188d38c3ae95a1f49&appKey=34839810&accountSite=xianyu&api=mtop.taobao.idle.trade.merchant.sold.get&jsv=2.7.2&type=json&timeout=20000
+org.springframework.web.client.ResourceAccessException: I/O error on POST request for "https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/": h5api.m.goofish.com
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:801)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:683)
+	at com.feijimiao.xianyuassistant.utils.HttpClientUtils.postWithHeaders(HttpClientUtils.java:103)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiUtils.callApiWithHeaders(XianyuApiUtils.java:226)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:84)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:62)
+	at com.feijimiao.xianyuassistant.service.impl.OrderServiceImpl.queryPendingOrders(OrderServiceImpl.java:379)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.pollAndDeliver(ApiDeliveryScheduler.java:66)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.scheduledApiDelivery(ApiDeliveryScheduler.java:54)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:87)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.net.UnknownHostException: h5api.m.goofish.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.base/java.net.Socket.connect(Unknown Source)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(Unknown Source)
+	at org.springframework.http.client.SimpleClientHttpRequest.executeInternal(SimpleClientHttpRequest.java:79)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 23 common frames omitted
+2026-09-17 13:07:32.212 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败：响应为空
+2026-09-17 13:08:00.072 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:08:26.502 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:08:52.180 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:09:19.983 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:09:51.434 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:10:17.130 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:10:45.073 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:11:10.434 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:11:39.867 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:12:06.089 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:12:31.780 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:12:58.641 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:13:24.702 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:13:54.642 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:14:20.061 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:14:52.260 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:15:18.008 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:15:44.381 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:16:14.603 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:16:40.801 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:17:06.568 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:17:34.051 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:18:02.647 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:18:27.998 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:18:54.002 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:19:23.706 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:19:49.152 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:20:19.193 [scheduling-1] ERROR c.feijimiao.xianyuassistant.utils.HttpClientUtils - HTTP POST请求失败(带响应头): url=https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/?t=1789651214183&v=1.0&sessionOption=AutoLoginOnly&dataType=json&valueType=string&sign=a013498e3b044f3b3fe92a7c83f3290f&appKey=34839810&accountSite=xianyu&api=mtop.taobao.idle.trade.merchant.sold.get&jsv=2.7.2&type=json&timeout=20000
+org.springframework.web.client.ResourceAccessException: I/O error on POST request for "https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/": h5api.m.goofish.com
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:801)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:683)
+	at com.feijimiao.xianyuassistant.utils.HttpClientUtils.postWithHeaders(HttpClientUtils.java:103)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiUtils.callApiWithHeaders(XianyuApiUtils.java:226)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:84)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:62)
+	at com.feijimiao.xianyuassistant.service.impl.OrderServiceImpl.queryPendingOrders(OrderServiceImpl.java:379)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.pollAndDeliver(ApiDeliveryScheduler.java:66)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.scheduledApiDelivery(ApiDeliveryScheduler.java:54)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:87)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.net.UnknownHostException: h5api.m.goofish.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.base/java.net.Socket.connect(Unknown Source)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(Unknown Source)
+	at org.springframework.http.client.SimpleClientHttpRequest.executeInternal(SimpleClientHttpRequest.java:79)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 23 common frames omitted
+2026-09-17 13:20:19.197 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败：响应为空
+2026-09-17 13:20:47.382 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:21:14.067 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:21:39.563 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:22:05.982 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:22:36.495 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:23:01.939 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:23:29.727 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:23:55.454 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:24:20.947 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:24:46.488 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:25:14.182 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:25:41.379 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:26:08.119 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:26:34.363 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:27:00.732 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:27:26.495 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:27:53.091 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:28:19.155 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:28:47.449 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:29:13.887 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:29:40.262 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:30:08.434 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:30:35.800 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:31:03.586 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:31:32.734 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:31:58.137 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:32:23.518 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:32:49.038 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:33:16.915 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:33:43.193 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:34:11.040 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:34:36.809 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:35:02.212 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:35:27.805 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:35:57.841 [scheduling-1] ERROR c.feijimiao.xianyuassistant.utils.HttpClientUtils - HTTP POST请求失败(带响应头): url=https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/?t=1789652152829&v=1.0&sessionOption=AutoLoginOnly&dataType=json&valueType=string&sign=2ef6a6d61df71d66772c30619a003781&appKey=34839810&accountSite=xianyu&api=mtop.taobao.idle.trade.merchant.sold.get&jsv=2.7.2&type=json&timeout=20000
+org.springframework.web.client.ResourceAccessException: I/O error on POST request for "https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/": h5api.m.goofish.com
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:801)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:683)
+	at com.feijimiao.xianyuassistant.utils.HttpClientUtils.postWithHeaders(HttpClientUtils.java:103)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiUtils.callApiWithHeaders(XianyuApiUtils.java:226)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:84)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:62)
+	at com.feijimiao.xianyuassistant.service.impl.OrderServiceImpl.queryPendingOrders(OrderServiceImpl.java:379)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.pollAndDeliver(ApiDeliveryScheduler.java:66)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.scheduledApiDelivery(ApiDeliveryScheduler.java:54)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:87)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.net.UnknownHostException: h5api.m.goofish.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.base/java.net.Socket.connect(Unknown Source)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(Unknown Source)
+	at org.springframework.http.client.SimpleClientHttpRequest.executeInternal(SimpleClientHttpRequest.java:79)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 23 common frames omitted
+2026-09-17 13:35:57.843 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败：响应为空
+2026-09-17 13:36:23.819 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:36:50.459 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:37:19.597 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:37:48.379 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:38:16.056 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:38:41.657 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:39:07.455 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:39:34.865 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:40:03.588 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:40:28.965 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:40:55.684 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:41:23.174 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:41:49.014 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:42:14.378 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:42:39.976 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:43:05.360 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:43:33.521 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:43:59.467 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:44:25.200 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:44:53.848 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:45:19.547 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:45:44.917 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:46:15.280 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:46:41.068 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:47:07.955 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:47:33.337 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:48:03.206 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:48:30.043 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:48:56.590 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:49:22.266 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:49:48.362 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:50:13.931 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:50:41.279 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:51:06.660 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:51:33.003 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:52:02.190 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:52:28.226 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:52:55.733 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:53:22.614 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:53:47.996 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:54:16.130 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:54:41.848 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:55:09.344 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:55:34.745 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:56:00.371 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:56:26.384 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:56:52.788 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:57:19.025 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:57:47.186 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:58:13.811 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:58:39.930 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:59:05.321 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 13:59:38.385 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:00:06.614 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:00:32.615 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:00:58.996 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:01:25.032 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:01:51.415 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:02:18.394 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:02:47.025 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:03:19.252 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:03:45.081 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:04:12.043 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:04:38.702 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:05:04.695 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:05:32.270 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:05:57.667 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:06:23.990 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:06:49.710 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:07:16.175 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:07:45.728 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:08:17.920 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:08:43.700 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:09:09.101 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:09:37.419 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:10:04.112 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:10:30.072 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:10:56.070 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:11:21.638 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:11:49.050 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:12:18.336 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:12:45.306 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:13:11.400 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:13:37.556 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:14:03.015 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:14:28.378 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:14:56.828 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:15:22.208 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:15:48.636 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:16:15.463 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:16:42.885 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:17:11.672 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:17:39.354 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:18:05.044 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:18:31.166 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:18:56.700 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:19:22.059 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:19:47.760 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:20:15.674 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:20:41.457 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:21:07.294 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:21:33.427 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:21:59.123 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:22:24.817 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:22:51.639 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:23:18.030 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:23:44.842 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:24:15.314 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:24:41.562 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:25:07.228 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:25:35.886 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:26:01.255 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:26:29.324 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:26:54.864 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:27:20.223 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:27:50.805 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:28:17.724 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:28:44.412 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:29:09.838 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:29:36.822 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:30:02.527 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:30:30.039 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:30:58.240 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:31:23.980 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:31:52.082 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:32:18.509 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:32:43.897 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:33:12.297 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:33:38.293 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:34:05.448 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:34:31.457 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:35:04.251 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:35:33.628 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:35:59.200 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:36:26.430 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:36:51.895 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:37:18.003 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:37:44.175 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:38:10.676 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:38:37.692 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:39:04.398 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:39:29.768 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:39:55.708 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:40:23.584 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:40:50.309 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:41:16.007 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:41:42.678 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:42:09.045 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:42:34.561 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:43:08.331 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:43:35.251 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:44:00.914 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:44:30.308 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:44:55.687 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:45:21.363 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:45:50.360 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:46:18.893 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:46:46.275 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:47:17.145 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:47:43.373 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:48:12.121 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:48:44.383 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:49:11.537 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:49:37.933 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:50:05.607 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:50:33.050 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:50:58.410 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:51:23.944 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:51:51.626 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:52:17.335 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:52:43.337 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:53:08.700 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:53:36.240 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:54:01.886 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:54:28.668 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:54:54.039 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:55:20.477 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:55:46.478 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:56:12.855 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:56:38.451 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:57:04.453 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:57:31.856 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:57:58.233 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:58:23.589 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:58:48.956 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:59:24.973 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 14:59:51.230 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:00:17.006 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:00:43.060 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:01:08.803 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:01:34.534 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:02:00.255 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:02:30.651 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:03:04.149 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:03:31.421 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:03:56.794 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:04:24.853 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:04:58.858 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:05:25.873 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:05:51.845 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:06:18.354 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:06:43.725 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:07:10.192 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:07:40.256 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:08:06.257 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:08:31.963 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:08:59.637 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:09:24.987 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:09:53.459 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:10:20.252 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:10:46.386 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:11:11.773 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:11:38.266 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:12:03.634 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:12:33.671 [scheduling-1] ERROR c.feijimiao.xianyuassistant.utils.HttpClientUtils - HTTP POST请求失败(带响应头): url=https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/?t=1789657948658&v=1.0&sessionOption=AutoLoginOnly&dataType=json&valueType=string&sign=419401849bbf74ec851fd320c5e6fb0b&appKey=34839810&accountSite=xianyu&api=mtop.taobao.idle.trade.merchant.sold.get&jsv=2.7.2&type=json&timeout=20000
+org.springframework.web.client.ResourceAccessException: I/O error on POST request for "https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/": h5api.m.goofish.com
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:801)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:683)
+	at com.feijimiao.xianyuassistant.utils.HttpClientUtils.postWithHeaders(HttpClientUtils.java:103)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiUtils.callApiWithHeaders(XianyuApiUtils.java:226)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:84)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:62)
+	at com.feijimiao.xianyuassistant.service.impl.OrderServiceImpl.queryPendingOrders(OrderServiceImpl.java:379)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.pollAndDeliver(ApiDeliveryScheduler.java:66)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.scheduledApiDelivery(ApiDeliveryScheduler.java:54)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:87)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.net.UnknownHostException: h5api.m.goofish.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.base/java.net.Socket.connect(Unknown Source)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(Unknown Source)
+	at org.springframework.http.client.SimpleClientHttpRequest.executeInternal(SimpleClientHttpRequest.java:79)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 23 common frames omitted
+2026-09-17 15:12:33.675 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败：响应为空
+2026-09-17 15:13:00.017 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:13:28.247 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:13:54.365 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 15:15:45.721 [scheduling-1] ERROR c.feijimiao.xianyuassistant.utils.HttpClientUtils - HTTP POST请求失败(带响应头): url=https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/?t=1789658140671&v=1.0&sessionOption=AutoLoginOnly&dataType=json&valueType=string&sign=626cb4c66835f6b33f46111362df9440&appKey=34839810&accountSite=xianyu&api=mtop.taobao.idle.trade.merchant.sold.get&jsv=2.7.2&type=json&timeout=20000
+org.springframework.web.client.ResourceAccessException: I/O error on POST request for "https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/": h5api.m.goofish.com
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:801)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:683)
+	at com.feijimiao.xianyuassistant.utils.HttpClientUtils.postWithHeaders(HttpClientUtils.java:103)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiUtils.callApiWithHeaders(XianyuApiUtils.java:226)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:84)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:62)
+	at com.feijimiao.xianyuassistant.service.impl.OrderServiceImpl.queryPendingOrders(OrderServiceImpl.java:379)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.pollAndDeliver(ApiDeliveryScheduler.java:66)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.scheduledApiDelivery(ApiDeliveryScheduler.java:54)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:87)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.net.UnknownHostException: h5api.m.goofish.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.base/java.net.Socket.connect(Unknown Source)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(Unknown Source)
+	at org.springframework.http.client.SimpleClientHttpRequest.executeInternal(SimpleClientHttpRequest.java:79)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 23 common frames omitted
+2026-09-17 15:15:45.723 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败：响应为空
+2026-09-17 15:16:12.695 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:10:56.216 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:11:21.703 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:11:47.862 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:12:13.312 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:12:41.230 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:13:07.224 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:13:32.747 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:13:58.209 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:14:23.846 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:14:49.228 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:15:17.326 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:15:42.764 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:16:08.237 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:16:33.612 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:16:59.611 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:17:25.002 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:17:52.176 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:18:17.575 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:18:42.949 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:19:08.324 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:19:33.834 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:19:59.200 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:20:25.680 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:20:51.224 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:21:16.792 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:21:42.888 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:22:08.297 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:22:33.717 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:23:03.763 [scheduling-1] ERROR c.feijimiao.xianyuassistant.utils.HttpClientUtils - HTTP POST请求失败(带响应头): url=https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/?t=1789662178753&v=1.0&sessionOption=AutoLoginOnly&dataType=json&valueType=string&sign=cb4cc5fd2e942dbc7295dd8a9a9d81f3&appKey=34839810&accountSite=xianyu&api=mtop.taobao.idle.trade.merchant.sold.get&jsv=2.7.2&type=json&timeout=20000
+org.springframework.web.client.ResourceAccessException: I/O error on POST request for "https://h5api.m.goofish.com/h5/mtop.taobao.idle.trade.merchant.sold.get/1.0/": h5api.m.goofish.com
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:801)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:683)
+	at com.feijimiao.xianyuassistant.utils.HttpClientUtils.postWithHeaders(HttpClientUtils.java:103)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiUtils.callApiWithHeaders(XianyuApiUtils.java:226)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:84)
+	at com.feijimiao.xianyuassistant.utils.XianyuApiCallUtils.callApiWithRetry(XianyuApiCallUtils.java:62)
+	at com.feijimiao.xianyuassistant.service.impl.OrderServiceImpl.queryPendingOrders(OrderServiceImpl.java:379)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.pollAndDeliver(ApiDeliveryScheduler.java:66)
+	at com.feijimiao.xianyuassistant.service.ApiDeliveryScheduler.scheduledApiDelivery(ApiDeliveryScheduler.java:54)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:87)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.net.UnknownHostException: h5api.m.goofish.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.base/java.net.Socket.connect(Unknown Source)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(Unknown Source)
+	at org.springframework.http.client.SimpleClientHttpRequest.executeInternal(SimpleClientHttpRequest.java:79)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 23 common frames omitted
+2026-09-17 16:23:03.765 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败：响应为空
+2026-09-17 16:23:29.299 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:23:54.729 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:24:20.682 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:24:46.740 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:25:13.967 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:25:41.341 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:26:06.701 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:26:32.466 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:26:57.859 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:27:23.229 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:27:50.726 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:28:16.136 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:28:42.143 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:29:07.681 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:29:33.061 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:29:58.648 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:30:29.355 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:30:54.744 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:31:22.324 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:31:48.003 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:32:13.383 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:32:39.916 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:33:08.252 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:33:33.793 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:33:59.604 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:34:25.020 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:34:50.695 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:35:16.383 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:35:43.236 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:37:01.161 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:37:26.585 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:37:53.327 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:38:18.764 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:38:44.140 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:39:09.573 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:39:35.449 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:40:00.825 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:40:28.392 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:40:53.809 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:41:19.219 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:41:44.665 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:42:10.437 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:42:36.104 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:43:02.244 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:43:27.647 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:43:54.037 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:44:19.437 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:44:45.555 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:45:10.976 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:45:37.457 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:46:02.858 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:46:29.001 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:46:54.362 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:47:20.476 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:47:45.856 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:48:12.722 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:48:38.971 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:49:04.508 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:49:29.946 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:49:55.722 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:50:21.084 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:50:47.323 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:51:18.205 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:51:43.587 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:52:09.616 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:52:34.994 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:53:01.512 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:53:26.867 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:53:52.252 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:54:17.609 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:54:44.157 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:55:09.532 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:55:36.063 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:56:01.424 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:56:26.930 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:56:52.262 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:57:18.485 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:57:44.421 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:58:10.400 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:58:36.016 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:59:02.930 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:59:28.249 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 16:59:54.303 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:00:19.739 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:00:46.125 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:01:11.436 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:01:36.946 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:02:02.289 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:02:28.623 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:02:53.961 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:03:19.748 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:03:45.039 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:04:10.477 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:04:35.781 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:05:01.605 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:05:26.951 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:05:53.112 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:06:18.406 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:06:44.089 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:07:09.360 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:07:35.540 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:08:00.953 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:08:27.105 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:08:52.417 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:09:18.014 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:09:43.312 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:10:09.084 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:10:34.453 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:11:00.919 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:11:32.544 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:11:57.956 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:12:24.409 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:12:49.689 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:13:15.682 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:13:40.986 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:14:06.290 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:14:31.637 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:14:57.385 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:15:22.671 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:15:48.664 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:16:13.957 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:16:39.262 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问
+2026-09-17 17:17:04.577 [scheduling-1] ERROR c.f.xianyuassistant.utils.XianyuApiCallUtils - 【账号1】API调用失败: PERMISSION_EXCEPTION::无权限访问

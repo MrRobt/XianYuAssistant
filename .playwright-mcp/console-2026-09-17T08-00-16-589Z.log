@@ -1,0 +1,11 @@
+[      36ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      62ms] [LOG] 发送请求: /claude-skill/list {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      62ms] [LOG] 发送请求: /claude-skill/status {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      82ms] [LOG] 收到响应: /claude-skill/status {code: 500, message: No static resource api/claude-skill/status.} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      83ms] [ERROR] Error: No static resource api/claude-skill/status.
+    at http://localhost:12400/assets/index-B_5elE_d.js:20:1187
+    at async en.request (http://localhost:12400/assets/index-B_5elE_d.js:6:2123)
+    at async Promise.all (index 1)
+    at async k (http://localhost:12400/assets/index-CJ7T5Zlo.js:1:1059) @ http://localhost:12400/assets/index-B_5elE_d.js:1
+[      84ms] [LOG] 收到响应: /claude-skill/list {code: 500, message: No static resource api/claude-skill/list.} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     551ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19

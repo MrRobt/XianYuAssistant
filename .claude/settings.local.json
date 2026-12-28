@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__codebase-manager__project_structure_tool"
+    ]
+  }
+}

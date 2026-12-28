@@ -206,4 +206,13 @@ public interface XianyuGoodsOrderMapper {
 
     @Select("SELECT COALESCE(SUM(CAST(total_price AS REAL)), 0) FROM xianyu_goods_order WHERE state = 1 AND confirm_state = 1 AND date(create_time) >= #{startDate} AND date(create_time) <= #{endDate}")
     double sumDeliverySuccessAmountByDateRange(@Param("startDate") String startDate, @Param("endDate") String endDate);
+
+    @Select("SELECT COUNT(*) FROM xianyu_goods_order " +
+            "WHERE xianyu_account_id = #{accountId} " +
+            "AND xy_goods_id = #{xyGoodsId} " +
+            "AND buyer_user_id = #{buyerUserId} " +
+            "AND state != -1")
+    int countPaidOrderForBuyer(@Param("accountId") Long accountId,
+                               @Param("xyGoodsId") String xyGoodsId,
+                               @Param("buyerUserId") String buyerUserId);
 }

@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"docker exec xianyu-assistant sh -c 'ps -ef | grep java | grep -v grep; echo \\\"---\\\"; ls -la /app/app.jar 2>/dev/null; echo \\\"---\\\"; ls -la /tmp/app.jar /tmp/*.jar 2>/dev/null'\",\"descriptio...",
+  "error": "Exit code 2\n    1 root      1:10 java -Xms256m -Xmx512m -Dserver.port=12400 -jar app.jar\n---\n-rwxr-xr-x 1 root root 229941530 Sep 18 17:11 /app/app.jar\n---",
+  "timestamp": "2026-09-18T17:47:49.543Z",
+  "retry_count": 1
+}

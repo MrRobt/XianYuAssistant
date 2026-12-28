@@ -1,11 +1,13 @@
 <script setup lang="ts">
-import { ref, onMounted, markRaw } from 'vue'
+import { ref, onMounted, markRaw, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { getCurrentUser, changePassword } from '@/api/system'
 import { logout } from '@/api/auth'
 import { getSetting, saveSetting, testEmail } from '@/api/setting'
 import { getAIStatus } from '@/api/ai'
 import { getBackupModules, exportBackup, importBackup, getLogDates, downloadLog, type BackupModule } from '@/api/backup'
+import { getClaudeDefaultPrompt, saveClaudeDefaultPrompt as apiSaveClaudeDefaultPrompt } from '@/api/claude-system-prompt'
+import { testClaudeApi } from '@/api/claude-test'
 import { toast } from '@/utils/toast'
 import { showConfirm } from '@/utils/confirm'
 import { clearAuthToken } from '@/utils/request'
@@ -118,6 +120,7 @@ const menuItems = [
   { key: 'account', label: '系统账号', icon: markRaw(IconUser) },
   { key: 'ai', label: 'AI 服务配置', icon: markRaw(IconRobot) },
   { key: 'prompt', label: 'AI客服配置', icon: markRaw(IconChat) },
+  { key: 'claude', label: 'Claude 售后配置', icon: markRaw(IconRobot) },
   { key: 'email', label: '邮箱通知', icon: markRaw(IconMail) },
   { key: 'backup', label: '备份与恢复', icon: markRaw(IconBackup) },
   { key: 'about', label: '关于', icon: markRaw(IconInfo) }
@@ -737,6 +740,120 @@ function handleBackupMenuEnter() {
   loadBackupModules()
   loadLogDates()
 }
+
+// ========== Claude 售后配置（CLI 模式） ==========
+const claudeConfig = ref({
+  baseUrl: '',
+  apiKey: '',
+  model: 'claude-sonnet-5',
+  protocol: 'anthropic',
+  maxTokens: 4096,
+  timeoutSeconds: 120,
+  enabled: false
+})
+const claudeConfigLoaded = ref(false)
+const claudeDefaultPrompt = ref('')
+
+async function loadClaudeConfig() {
+  try {
+    const keys = ['anthropic_base_url', 'anthropic_api_key', 'anthropic_model', 'anthropic_protocol', 'anthropic_max_tokens', 'anthropic_request_timeout_seconds', 'claude_use_cli']
+    const results = await Promise.all(keys.map(k => getSetting({ settingKey: k })))
+    const get = (i: number) => (results[i]?.code === 200 ? (results[i].data?.settingValue ?? '') : '')
+    claudeConfig.value = {
+      baseUrl: get(0),
+      apiKey: get(1),
+      model: get(2) || 'claude-sonnet-5',
+      protocol: get(3) || 'anthropic',
+      maxTokens: parseInt(get(4)) || 4096,
+      timeoutSeconds: parseInt(get(5)) || 120,
+      enabled: get(6) === '1'
+    }
+    claudeConfigLoaded.value = true
+  } catch (e) {
+    console.error('加载 Claude 配置失败', e)
+  }
+}
+
+async function saveClaudeConfig() {
+  try {
+    await Promise.all([
+      saveSetting({ settingKey: 'anthropic_base_url', settingValue: claudeConfig.value.baseUrl }),
+      saveSetting({ settingKey: 'anthropic_api_key', settingValue: claudeConfig.value.apiKey }),
+      saveSetting({ settingKey: 'anthropic_model', settingValue: claudeConfig.value.model }),
+      saveSetting({ settingKey: 'anthropic_protocol', settingValue: claudeConfig.value.protocol }),
+      saveSetting({ settingKey: 'anthropic_max_tokens', settingValue: String(claudeConfig.value.maxTokens) }),
+      saveSetting({ settingKey: 'anthropic_request_timeout_seconds', settingValue: String(claudeConfig.value.timeoutSeconds) }),
+      saveSetting({ settingKey: 'claude_use_cli', settingValue: claudeConfig.value.enabled ? '1' : '0' })
+    ])
+    toast.success('Claude 配置已保存')
+  } catch (e) {
+    toast.error('保存失败')
+  }
+}
+
+async function loadClaudeDefaultPrompt() {
+  try {
+    const res: any = await getClaudeDefaultPrompt()
+    if (res.code === 200 && res.data) claudeDefaultPrompt.value = res.data.settingValue || ''
+  } catch (e) {
+    toast.error('加载默认 prompt 失败')
+  }
+}
+
+async function saveClaudeDefaultPrompt() {
+  try {
+    const res: any = await apiSaveClaudeDefaultPrompt({ prompt: claudeDefaultPrompt.value })
+    if (res.code === 200) toast.success('默认 prompt 已保存')
+    else toast.error(res.msg || '保存失败')
+  } catch (e) {
+    toast.error('保存失败')
+  }
+}
+
+// 测试 Claude API 连通性（无需真实账号消息）
+const claudeTestRunning = ref(false)
+const claudeTestResult = ref<null | {
+  ok: boolean
+  latencyMs?: number
+  model?: string
+  replySnippet?: string
+  httpStatus?: number
+  error?: string
+}>(null)
+
+async function runClaudeApiTest() {
+  if (claudeTestRunning.value) return
+  claudeTestRunning.value = true
+  claudeTestResult.value = null
+  try {
+    const res: any = await testClaudeApi()
+    if (res && res.code === 200 && res.data) {
+      const r = res.data
+      claudeTestResult.value = r
+      if (r.ok) {
+        toast.success(`Claude API 测试成功 · ${r.latencyMs ?? '-'}ms · "${r.replySnippet || ''}"`)
+      } else {
+        toast.error(r.error || `测试失败 (HTTP ${r.httpStatus ?? '-'})`)
+      }
+    } else {
+      toast.error(res?.msg || '测试请求失败')
+    }
+  } catch (e: any) {
+    toast.error('测试异常: ' + (e?.message || e))
+  } finally {
+    claudeTestRunning.value = false
+  }
+}
+
+// Claude tab 首次进入时加载
+const claudeTabLoaded = ref(false)
+watch(activeMenu, (v) => {
+  if (v === 'claude' && !claudeTabLoaded.value) {
+    claudeTabLoaded.value = true
+    loadClaudeConfig()
+    loadClaudeDefaultPrompt()
+  }
+})
 </script>
 
 <template>
@@ -1106,6 +1223,84 @@ function handleBackupMenuEnter() {
               </button>
             </div>
           </div>
+        </div>
+      </div>
+
+      <!-- Claude 售后配置 -->
+      <div v-if="activeMenu === 'claude'" class="settings__panel">
+        <div class="settings__panel-title">Claude 售后配置</div>
+
+        <div class="settings__section">
+          <div class="settings__section-header">
+            <div class="settings__section-title">Anthropic 渠道</div>
+            <div class="settings__section-header-actions">
+              <button class="settings__btn" :disabled="claudeTestRunning" @click="runClaudeApiTest">
+                {{ claudeTestRunning ? '测试中…' : '测试 API' }}
+              </button>
+              <button class="settings__btn settings__btn--primary" @click="saveClaudeConfig">保存</button>
+            </div>
+          </div>
+          <p class="settings__section-desc">
+            售后买家消息通过 Java HttpClient 直调 Anthropic Messages API（或 OpenAI 兼容代理）。开启 <code>claude_use_cli=1</code> 后，已绑定的买家消息会自动走该渠道。
+          </p>
+
+          <div class="settings__field">
+            <label class="settings__label">API Base URL</label>
+            <input class="settings__input" v-model="claudeConfig.baseUrl" placeholder="https://api.anthropic.com 或 https://your-proxy/anthropic" />
+            <span class="settings__label-hint">支持 Anthropic 协议（/v1/messages）或 OpenAI 协议（/v1/chat/completions），按"协议"选择</span>
+          </div>
+
+          <div class="settings__field">
+            <label class="settings__label">API Key</label>
+            <input class="settings__input" type="password" v-model="claudeConfig.apiKey" placeholder="x-api-key 或 Bearer token" />
+          </div>
+
+          <div class="settings__field">
+            <label class="settings__label">模型</label>
+            <input class="settings__input" v-model="claudeConfig.model" placeholder="如 claude-sonnet-5 或 claude-3-5-sonnet-20241022" />
+          </div>
+
+          <div class="settings__field">
+            <label class="settings__label">协议</label>
+            <select class="settings__select" v-model="claudeConfig.protocol">
+              <option value="anthropic">Anthropic（POST /v1/messages）</option>
+              <option value="openai">OpenAI 兼容（POST /v1/chat/completions）</option>
+            </select>
+          </div>
+
+          <div class="settings__field settings__field--inline">
+            <div>
+              <label class="settings__label">Max Tokens</label>
+              <input class="settings__input" type="number" v-model.number="claudeConfig.maxTokens" min="1" max="32768" />
+            </div>
+            <div>
+              <label class="settings__label">超时（秒）</label>
+              <input class="settings__input" type="number" v-model.number="claudeConfig.timeoutSeconds" min="5" max="600" />
+            </div>
+          </div>
+
+          <div class="settings__field">
+            <label class="settings__label">启用 Claude 售后渠道</label>
+            <label class="switch">
+              <input type="checkbox" v-model="claudeConfig.enabled" />
+              <span class="switch__slider"></span>
+            </label>
+            <span class="settings__label-hint">勾选后，已绑定的买家消息由 Claude 接管（售前继续走原 AI 渠道）</span>
+          </div>
+        </div>
+
+        <div class="settings__section">
+          <div class="settings__section-header">
+            <div class="settings__section-title">默认 System Prompt</div>
+            <div class="settings__section-header-actions">
+              <button class="settings__btn" @click="loadClaudeDefaultPrompt">重新加载</button>
+              <button class="settings__btn settings__btn--primary" @click="saveClaudeDefaultPrompt">保存</button>
+            </div>
+          </div>
+          <p class="settings__section-desc">
+            买家已绑定但商品未挂具体技能时，Claude 会使用这个系统提示词。留空 = 使用内置默认（"你是一个专业的闲鱼卖家助手..."）。
+          </p>
+          <textarea class="settings__textarea" v-model="claudeDefaultPrompt" rows="10" placeholder="例如：你是一个专业、耐心的闲鱼售后客服，回答买家关于已购商品的咨询。"></textarea>
         </div>
       </div>
 

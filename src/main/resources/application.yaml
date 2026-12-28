@@ -67,3 +67,22 @@ websocket:
   message-retry-delay: 1000
   # 打印原始消息开关（解密后的消息）
   print-raw-message: true
+
+# Claude 技能配置
+claude:
+  skill:
+    enabled: true
+    session-ttl-minutes: 30
+    sandbox-timeout-ms: 10000
+    sandbox-max-output-bytes: 4096
+    sandbox-cwd: ${user.home}/.xianyu/claude_sandbox
+    default-model: claude-3-5-sonnet
+  # 售后 Claude 渠道（claude_use_cli=1 时由 ClaudeSkillExecutor 调用 ClaudeCliService）
+  # 当前用 Java HttpClient 直调 Anthropic Messages API，不再依赖容器内 Bun binary
+  cli:
+    timeout-seconds: 120
+    # 以下三项也可在系统设置页面填（setting_key 前缀 anthropic_*），DB 值优先
+    base-url: ${ANTHROPIC_BASE_URL:}
+    api-key: ${ANTHROPIC_AUTH_TOKEN:}
+    model: ${ANTHROPIC_DEFAULT_SONNET_MODEL:claude-sonnet-5}
+    protocol: anthropic   # anthropic 或 openai

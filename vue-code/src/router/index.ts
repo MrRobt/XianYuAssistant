@@ -81,6 +81,30 @@ const router = createRouter({
       meta: { title: '自动回复', icon: '💭' }
     },
     {
+      path: '/claude-skill',
+      name: 'claude-skill',
+      component: () => import('@/views/claude-skill/index.vue'),
+      meta: { title: 'Claude 技能', icon: '🧠' }
+    },
+    {
+      path: '/claude-skill-binding',
+      name: 'claude-skill-binding',
+      component: () => import('@/views/claude-skill-binding/index.vue'),
+      meta: { title: 'Claude 技能绑定', icon: '🔗' }
+    },
+    {
+      path: '/buyer-cli-binding',
+      name: 'buyer-cli-binding',
+      component: () => import('@/views/buyer-cli-binding/index.vue'),
+      meta: { title: '买家 CLI 绑定', icon: '🤝' }
+    },
+    {
+      path: '/claude-sessions',
+      name: 'claude-sessions',
+      component: () => import('@/views/claude-sessions/index.vue'),
+      meta: { title: 'Claude 会话记录', icon: '💬' }
+    },
+    {
       path: '/operation-log',
       name: 'operation-log',
       component: () => import('@/views/operation-log/index.vue'),

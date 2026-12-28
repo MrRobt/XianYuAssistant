@@ -1,6 +1,7 @@
 package com.feijimiao.xianyuassistant.service.impl;
 
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.feijimiao.xianyuassistant.config.claude.DynamicClaudeChatClientManager;
 import com.feijimiao.xianyuassistant.config.rag.DynamicAIChatClientManager;
 import com.feijimiao.xianyuassistant.entity.XianyuSysSetting;
 import com.feijimiao.xianyuassistant.mapper.XianyuSysSettingMapper;
@@ -29,7 +30,11 @@ public class SysSettingServiceImpl implements SysSettingService {
     private static final DateTimeFormatter FORMATTER = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss.SSS");
 
     /** AI相关配置键，变更时需要触发ChatClient重建 */
-    private static final Set<String> AI_RELATED_KEYS = Set.of("ai_api_key", "ai_base_url", "ai_model");
+    private static final Set<String> AI_RELATED_KEYS = Set.of(
+        "ai_api_key", "ai_base_url", "ai_model",
+        "claude_api_key", "claude_base_url", "claude_model",
+        "claude_use_cli"
+    );
 
     @Autowired
     private XianyuSysSettingMapper sysSettingMapper;
@@ -37,6 +42,10 @@ public class SysSettingServiceImpl implements SysSettingService {
     @Autowired
     @Lazy
     private DynamicAIChatClientManager dynamicAIChatClientManager;
+
+    @Autowired
+    @Lazy
+    private DynamicClaudeChatClientManager dynamicClaudeChatClientManager;
 
     @Override
     public String getSettingValue(String settingKey) {
@@ -124,6 +133,10 @@ public class SysSettingServiceImpl implements SysSettingService {
         if (AI_RELATED_KEYS.contains(reqBO.getSettingKey().trim())) {
             log.info("[SysSetting] AI配置变更，触发ChatClient重建: key={}", reqBO.getSettingKey());
             dynamicAIChatClientManager.forceRebuild();
+            // 如果是 Claude 相关配置，也触发 Claude ChatClient 重建
+            if (reqBO.getSettingKey().startsWith("claude_")) {
+                dynamicClaudeChatClientManager.forceRebuild();
+            }
         }
     }
 
@@ -142,6 +155,10 @@ public class SysSettingServiceImpl implements SysSettingService {
         if (AI_RELATED_KEYS.contains(settingKey.trim())) {
             log.info("[SysSetting] AI配置删除，触发ChatClient重建: key={}", settingKey);
             dynamicAIChatClientManager.forceRebuild();
+            // 如果是 Claude 相关配置，也触发 Claude ChatClient 重建
+            if (settingKey.startsWith("claude_")) {
+                dynamicClaudeChatClientManager.forceRebuild();
+            }
         }
     }
 }

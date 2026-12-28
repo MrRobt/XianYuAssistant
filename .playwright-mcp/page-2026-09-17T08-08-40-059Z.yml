@@ -1,0 +1,13 @@
+- generic [ref=f9e3]:
+  - generic [ref=f9e4]:
+    - button "☰" [ref=f9e5] [cursor=pointer]
+    - generic [ref=f9e7]: 闲鱼自动化
+  - main [ref=f9e10]:
+    - generic [ref=f9e11]:
+      - generic [ref=f9e12]:
+        - heading "Claude 技能目录" [level=2] [ref=f9e13]
+        - paragraph [ref=f9e14]: 为已购商品绑定 Claude 技能，让 Claude 真正帮买家完成服务（售前仍走 DeepSeek）
+      - generic [ref=f9e15]:
+        - button "+ 新增技能" [ref=f9e16] [cursor=pointer]
+        - button "刷新" [ref=f9e17] [cursor=pointer]
+      - generic [ref=f9e18]: 加载中…

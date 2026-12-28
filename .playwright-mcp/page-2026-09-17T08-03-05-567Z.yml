@@ -1,0 +1,31 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - button "☰" [ref=f5e5] [cursor=pointer]
+      - generic [ref=f5e7]: 闲鱼自动化
+    - main [ref=f5e10]:
+      - generic [ref=f5e11]:
+        - generic [ref=f5e12]:
+          - heading "Claude 技能目录" [level=2] [ref=f5e13]
+          - paragraph [ref=f5e14]: 为已购商品绑定 Claude 技能，让 Claude 真正帮买家完成服务（售前仍走 DeepSeek）
+        - generic [ref=f5e15]:
+          - button "+ 新增技能" [ref=f5e16] [cursor=pointer]
+          - button "刷新" [ref=f5e17] [cursor=pointer]
+        - table [ref=f5e18]:
+          - rowgroup [ref=f5e19]:
+            - row [ref=f5e20]:
+              - columnheader "ID" [ref=f5e21]
+              - columnheader "Code" [ref=f5e22]
+              - columnheader "名称" [ref=f5e23]
+              - columnheader "类型" [ref=f5e24]
+              - columnheader "默认模型" [ref=f5e25]
+              - columnheader "工具数" [ref=f5e26]
+              - columnheader "最大工具调用" [ref=f5e27]
+              - columnheader "最大消息" [ref=f5e28]
+              - columnheader "状态" [ref=f5e29]
+              - columnheader "内置" [ref=f5e30]
+              - columnheader "操作" [ref=f5e31]
+          - rowgroup
+  - generic:
+    - generic [ref=f5e32]: 账号已在其他设备登录
+    - generic [ref=f5e37]: 账号已在其他设备登录

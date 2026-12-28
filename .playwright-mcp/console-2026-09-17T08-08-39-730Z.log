@@ -1,0 +1,10 @@
+[     251ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[     285ms] [LOG] 发送请求: /claude-skill/list {} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[     285ms] [LOG] 发送请求: /claude-skill/status {} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[     795ms] [LOG] 收到响应: /claude-skill/status {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[     797ms] [LOG] 收到响应: /claude-skill/list {code: 200, msg: 操作成功, data: Array(6)} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[    1380ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[   18376ms] [LOG] 发送请求: /account/list {} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[   18376ms] [LOG] 发送请求: /claude-skill/listEnabled {} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[   18403ms] [LOG] 收到响应: /claude-skill/listEnabled {code: 200, msg: 操作成功, data: Array(1)} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19
+[   18412ms] [LOG] 收到响应: /account/list {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-Deb1Zqm1.js:19

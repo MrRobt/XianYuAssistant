@@ -1,0 +1,32 @@
+[      23ms] [LOG] 发送请求: /system/checkUpdate undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      30ms] [LOG] 发送请求: /dashboard/stats {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      30ms] [LOG] 发送请求: /data-panel/stats {date: 2026-09-16} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      30ms] [LOG] 发送请求: /data-panel/trend {} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      39ms] [LOG] 收到响应: /data-panel/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      40ms] [LOG] 收到响应: /data-panel/trend {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      43ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      43ms] [LOG] 发送请求: /data-panel/salesRevenue {dimension: day, startDate: 2026-09-03, endDate: 2026-09-17} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      62ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[      74ms] [LOG] 收到响应: /dashboard/stats {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     131ms] [LOG] 收到响应: /data-panel/salesRevenue {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[     529ms] [LOG] 收到响应: /system/checkUpdate {code: 200, msg: 操作成功, data: Object} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[    3052ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[    3073ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[    6053ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[    6073ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[    9052ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[    9072ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   12053ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   12071ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   15052ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   15071ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   18051ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   18065ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   21052ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   21070ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   24052ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   24079ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   27053ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   27072ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   30050ms] [LOG] 发送请求: /data-panel/realtimeRevenue undefined @ http://localhost:12400/assets/index-B_5elE_d.js:19
+[   30062ms] [LOG] 收到响应: /data-panel/realtimeRevenue {code: 200, msg: 操作成功, data: 0} @ http://localhost:12400/assets/index-B_5elE_d.js:19
